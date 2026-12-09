@@ -1,6 +1,6 @@
 # SQL Server database project
 
-Create the project here from Visual Studio: **File -> New -> Project -> SQL Server Database Project**, name it `MEDUSA`, location = this folder, and tick "Place solution and project in the same directory".
+The project is an SDK-style SQL project (`MEDUSA.sqlproj`), which works in VS Code (SQL Database Projects extension) and, if anyone in the group prefers it, in Visual Studio. Build it with `dotnet build` and deploy the result to LocalDB.
 
 Planned layout inside the project:
 

@@ -30,5 +30,6 @@ The editable diagrams live in Lucidchart (document "MEDUSA Visit Cycle - ER Diag
 
 ## Tooling
 
-- Visual Studio with the **Data storage and processing** workload (SQL Server Data Tools + LocalDB).
-- Optional: SQL Server Management Studio for the import wizard.
+- **VS Code** with Microsoft's **SQL Server (mssql)** extension and the **SQL Database Projects** extension (connect, run queries, build the `database/` project).
+- **SQL Server Express LocalDB** (a local SQL Server for development) and the **.NET SDK** (used to build the SQL project).
+- Git and the GitHub CLI for version control.

@@ -38,6 +38,7 @@ A running record of what was built and why. Newest entries at the bottom. Add an
 - Both Lucid pages re-laid out top-down: LOCATION and EMPLOYEE on top, staff hierarchy top right, visit cycle down the middle (APPOINTMENT -> ENCOUNTER -> CLAIM / PATIENT_STATEMENT -> PAYMENT), patients and insurance on the left, diagnosis/procedure codes to the right of ENCOUNTER.
 - EER fixes: added the missing Books line (BR-14), restored Belongs to (BR-17) and Includes.
 
-## 8. Next: SQL (logical and physical design) in Visual Studio
-- SQL Server Database Project in `database/`. Build order: reference tables -> EMPLOYEE and subtypes -> PATIENT, subtypes, insurance -> APPOINTMENT, ENCOUNTER -> coding tables -> CLAIM, PATIENT_STATEMENT -> PAYMENT.
+## 8. Next: SQL (logical and physical design)
+- Tooling decision: VS Code (mssql + SQL Database Projects extensions) with SQL Server Express LocalDB, instead of full Visual Studio, to keep the install light.
+- SDK-style SQL project in `database/`. Build order: reference tables -> EMPLOYEE and subtypes -> PATIENT, subtypes, insurance -> APPOINTMENT, ENCOUNTER -> coding tables -> CLAIM, PATIENT_STATEMENT -> PAYMENT.
 - Rules marked "Trigger" on the dataset's BUSINESS_RULES sheet become triggers; derived attributes become computed columns or views.
