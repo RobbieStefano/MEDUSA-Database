@@ -1,0 +1,22 @@
+# Visual Studio / SSDT
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.dbmdl
+*.jfm
+*.publish.xml.user
+
+# Python
+__pycache__/
+*.pyc
+
+# Intermediate dataset pickles (rebuilt by tools/dataset; data.pkl is the kept source)
+tools/dataset/small.pkl
+tools/dataset/v3.pkl
+tools/dataset/v4.pkl
+tools/dataset/v5.pkl
+
+# Office lock files
+~$*
