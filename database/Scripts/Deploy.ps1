@@ -15,7 +15,7 @@ $ErrorActionPreference = "Stop"
 $root = Split-Path $PSScriptRoot -Parent
 
 function Invoke-Sql([string]$file, [string]$db = $Database) {
-    Write-Host "  $($file.Replace("$root\", ""))"
+    Write-Host ("  " + $file.Substring($root.Length + 1))
     & sqlcmd -S $Server -E -C -I -b -d $db -i $file
     if ($LASTEXITCODE -ne 0) { throw "Failed: $file" }
 }
