@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.Build.Sql/1.0.0">
+  <PropertyGroup>
+    <Name>MEDUSA</Name>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql160DatabaseSchemaProvider</DSP>
+    <ModelCollation>1033, CI</ModelCollation>
+    <TreatTSqlWarningsAsErrors>False</TreatTSqlWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Deployment, data-load and test scripts are run by Scripts/Deploy.ps1, not compiled into the schema -->
+    <Build Remove="Scripts\**" />
+    <Build Remove="Tests\**" />
+    <None Include="Scripts\**" />
+    <None Include="Tests\**" />
+  </ItemGroup>
+</Project>
