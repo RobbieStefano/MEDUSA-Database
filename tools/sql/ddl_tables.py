@@ -1,4 +1,4 @@
-"""Source of truth for the MEDUSA table DDL. Run gen_ddl.py to write database/Tables/*.sql."""
+"""MEDUSA table definitions (CREATE TABLE bodies), in foreign-key load order."""
 V10 = "VARCHAR(10)"
 MONEY = "DECIMAL(10,2)"
 YN = lambda t, c: f"CONSTRAINT CK_{t}_{c} CHECK ({c} IN ('Y','N'))"

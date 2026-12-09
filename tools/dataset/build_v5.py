@@ -24,6 +24,7 @@ DATE_FMT = 'yyyy-mm-dd'
 DT_FMT = 'yyyy-mm-dd hh:mm'
 
 wb = Workbook()
+wb.properties.creator = "MEDUSA Project Team"
 ws0 = wb.active
 ws0.title = "README"
 wsd = wb.create_sheet("DATA_DICTIONARY")
