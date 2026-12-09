@@ -11,4 +11,5 @@ INSERT INTO dbo.INSURANCE_PLAN (PlanID, PayerID, PlanName, PlanType, PrimaryCare
     ('PL08', 'PY06', 'Northstar Medicare Advantage HMO', 'Medicare Advantage HMO', 10, 0, 0.0),
     ('PL09', 'PY06', 'Northstar Choice PPO', 'PPO', 25, 1250, 0.2),
     ('PL10', 'PY05', 'Meridian Medicare Supplement Plan G', 'Medicare Supplement', 0, 0, 0.0);
-PRINT 'INSURANCE_PLAN: ' + CAST((SELECT COUNT(*) FROM dbo.INSURANCE_PLAN) AS VARCHAR(10)) + ' rows (expected 10)';
+DECLARE @n INT = (SELECT COUNT(*) FROM dbo.INSURANCE_PLAN);
+PRINT 'INSURANCE_PLAN: ' + CAST(@n AS VARCHAR(10)) + ' rows (expected 10)';

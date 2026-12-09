@@ -24,4 +24,5 @@ INSERT INTO dbo.NEW_PATIENT (PatientID, FirstVisitDate, ReferralSource) VALUES
     ('P10265', '2026-06-02', 'Insurance directory'),
     ('P10266', '2026-07-29', 'Insurance directory'),
     ('P10271', '2026-05-07', 'Physician referral');
-PRINT 'NEW_PATIENT: ' + CAST((SELECT COUNT(*) FROM dbo.NEW_PATIENT) AS VARCHAR(10)) + ' rows (expected 23)';
+DECLARE @n INT = (SELECT COUNT(*) FROM dbo.NEW_PATIENT);
+PRINT 'NEW_PATIENT: ' + CAST(@n AS VARCHAR(10)) + ' rows (expected 23)';

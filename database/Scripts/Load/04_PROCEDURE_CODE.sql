@@ -30,4 +30,5 @@ INSERT INTO dbo.PROCEDURE_CODE (CPTCode, Description, Category, StandardFee) VAL
     ('10060', 'Incision and drainage of abscess, simple', 'Procedure', 260),
     ('69210', 'Removal of impacted cerumen, instrumentation', 'Procedure', 95),
     ('17110', 'Destruction of benign lesions (warts), up to 14', 'Procedure', 180);
-PRINT 'PROCEDURE_CODE: ' + CAST((SELECT COUNT(*) FROM dbo.PROCEDURE_CODE) AS VARCHAR(10)) + ' rows (expected 29)';
+DECLARE @n INT = (SELECT COUNT(*) FROM dbo.PROCEDURE_CODE);
+PRINT 'PROCEDURE_CODE: ' + CAST(@n AS VARCHAR(10)) + ' rows (expected 29)';

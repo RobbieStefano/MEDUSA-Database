@@ -32,4 +32,5 @@ INSERT INTO dbo.DIAGNOSIS_CODE (ICD10Code, Description, Category, IsChronic) VAL
     ('Z00.00', 'Encounter for general adult medical exam without abnormal findings', 'Preventive', 'N'),
     ('Z00.129', 'Encounter for routine child health exam without abnormal findings', 'Preventive', 'N'),
     ('Z23', 'Encounter for immunization', 'Preventive', 'N');
-PRINT 'DIAGNOSIS_CODE: ' + CAST((SELECT COUNT(*) FROM dbo.DIAGNOSIS_CODE) AS VARCHAR(10)) + ' rows (expected 31)';
+DECLARE @n INT = (SELECT COUNT(*) FROM dbo.DIAGNOSIS_CODE);
+PRINT 'DIAGNOSIS_CODE: ' + CAST(@n AS VARCHAR(10)) + ' rows (expected 31)';

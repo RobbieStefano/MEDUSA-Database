@@ -266,4 +266,5 @@ INSERT INTO dbo.ENCOUNTER (EncounterID, AppointmentID, PatientID, ProviderEmploy
     ('ENC0262', 'A0323', 'P10052', 'E1006', 'E1045', 'E1027', 'Y', '2026-11-11 15:28:00', '2026-11-11 15:37:00', '2026-11-11 16:09:00', 71.3, 150.5, 128, 94, 92, 98.8, 'Blood pressure follow-up', 'Complete', 26),
     ('ENC0263', 'A0324', 'P10267', 'E1003', 'E1041', NULL, 'Y', '2026-11-12 13:20:00', '2026-11-12 13:24:00', '2026-11-12 13:45:00', NULL, NULL, NULL, NULL, NULL, NULL, 'Depression follow-up', 'Complete', NULL),
     ('ENC0264', 'A0325', 'P10184', 'E1003', 'E1041', 'E1024', 'Y', '2026-11-13 09:29:00', '2026-11-13 09:41:00', '2026-11-13 10:07:00', 67.1, 172.2, 132, 71, 87, 98.8, 'Depression follow-up', 'Complete', 26);
-PRINT 'ENCOUNTER: ' + CAST((SELECT COUNT(*) FROM dbo.ENCOUNTER) AS VARCHAR(10)) + ' rows (expected 264)';
+DECLARE @n INT = (SELECT COUNT(*) FROM dbo.ENCOUNTER);
+PRINT 'ENCOUNTER: ' + CAST(@n AS VARCHAR(10)) + ' rows (expected 264)';

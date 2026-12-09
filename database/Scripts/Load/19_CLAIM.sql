@@ -269,4 +269,5 @@ INSERT INTO dbo.CLAIM (ClaimID, EncounterID, PolicyID, EmployeeID, ClaimSequence
     ('CLM0265', 'ENC0262', 'POL022', 'E1047', 'Primary', '2026-11-15', NULL, NULL, NULL, 'Pending', NULL, NULL),
     ('CLM0266', 'ENC0263', 'POL097', 'E1047', 'Primary', '2026-11-14', NULL, NULL, NULL, 'Pending', NULL, NULL),
     ('CLM0267', 'ENC0264', 'POL067', NULL, 'Primary', NULL, NULL, NULL, NULL, 'Ready to Submit', NULL, NULL);
-PRINT 'CLAIM: ' + CAST((SELECT COUNT(*) FROM dbo.CLAIM) AS VARCHAR(10)) + ' rows (expected 267)';
+DECLARE @n INT = (SELECT COUNT(*) FROM dbo.CLAIM);
+PRINT 'CLAIM: ' + CAST(@n AS VARCHAR(10)) + ' rows (expected 267)';

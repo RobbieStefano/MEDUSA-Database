@@ -51,4 +51,5 @@ INSERT INTO dbo.EMPLOYEE (EmployeeID, FirstName, LastName, JobTitle, EmployeeTyp
     ('E1048', 'James', 'Brooks', 'Medical Coder', 'Administrative', '2019-09-24', 'L01', 'E1046'),
     ('E1049', 'Elizabeth', 'Williams', 'Billing Specialist', 'Administrative', '2025-05-19', 'L01', 'E1046'),
     ('E1050', 'Josiah', 'Morgan', 'Billing Specialist', 'Administrative', '2021-09-04', 'L01', 'E1046');
-PRINT 'EMPLOYEE: ' + CAST((SELECT COUNT(*) FROM dbo.EMPLOYEE) AS VARCHAR(10)) + ' rows (expected 50)';
+DECLARE @n INT = (SELECT COUNT(*) FROM dbo.EMPLOYEE);
+PRINT 'EMPLOYEE: ' + CAST(@n AS VARCHAR(10)) + ' rows (expected 50)';

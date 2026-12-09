@@ -66,4 +66,5 @@ INSERT INTO dbo.PATIENT_STATEMENT (StatementID, EncounterID, StatementDate, Amou
     ('ST063', 'ENC0220', '2026-11-01', 10.0, '2026-12-01', 'Sent'),
     ('ST064', 'ENC0234', '2026-11-09', 15.29, '2026-12-09', 'Sent'),
     ('ST065', 'ENC0235', '2026-11-12', 11.76, '2026-12-12', 'Sent');
-PRINT 'PATIENT_STATEMENT: ' + CAST((SELECT COUNT(*) FROM dbo.PATIENT_STATEMENT) AS VARCHAR(10)) + ' rows (expected 65)';
+DECLARE @n INT = (SELECT COUNT(*) FROM dbo.PATIENT_STATEMENT);
+PRINT 'PATIENT_STATEMENT: ' + CAST(@n AS VARCHAR(10)) + ' rows (expected 65)';

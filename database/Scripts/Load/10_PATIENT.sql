@@ -101,4 +101,5 @@ INSERT INTO dbo.PATIENT (PatientID, FirstName, LastName, DateOfBirth, Sex, Phone
     ('P10290', 'Lucy', 'Scott', '2023-03-08', 'F', '(330) 555-0130', 'edward.scott15@example.com', '7764 Lakeview Ave', 'North Riverbend', 'OH', '44813', 'L01', 'E1014', '2023-09-09', 'N', 'Y'),
     ('P10298', 'Yusuf', 'Robinson', '1952-05-14', 'M', '(330) 555-0190', NULL, '3242 Maple Dr', 'Riverbend', 'OH', '44812', 'L02', 'E1002', '2012-06-22', 'N', 'Y'),
     ('P10299', 'Matthew', 'Brown', '2025-09-12', 'M', '(330) 555-0181', 'edward.brown23@example.com', '4618 Willow Rd', 'Oakmont', 'OH', '44815', 'L01', 'E1012', '2025-10-03', 'N', 'N');
-PRINT 'PATIENT: ' + CAST((SELECT COUNT(*) FROM dbo.PATIENT) AS VARCHAR(10)) + ' rows (expected 100)';
+DECLARE @n INT = (SELECT COUNT(*) FROM dbo.PATIENT);
+PRINT 'PATIENT: ' + CAST(@n AS VARCHAR(10)) + ' rows (expected 100)';

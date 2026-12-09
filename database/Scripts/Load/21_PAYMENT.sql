@@ -395,4 +395,5 @@ INSERT INTO dbo.PAYMENT (PaymentID, EncounterID, ClaimID, StatementID, PaymentDa
     ('PAY0391', 'ENC0245', 'CLM0248', NULL, '2026-11-13', 'Insurance', 'EFT', 155.45, 'E1049'),
     ('PAY0392', 'ENC0208', 'CLM0212', NULL, '2026-11-15', 'Insurance', 'EFT', 22.85, 'E1046'),
     ('PAY0393', 'ENC0250', 'CLM0253', NULL, '2026-11-15', 'Insurance', 'Check', 137.47, 'E1046');
-PRINT 'PAYMENT: ' + CAST((SELECT COUNT(*) FROM dbo.PAYMENT) AS VARCHAR(10)) + ' rows (expected 393)';
+DECLARE @n INT = (SELECT COUNT(*) FROM dbo.PAYMENT);
+PRINT 'PAYMENT: ' + CAST(@n AS VARCHAR(10)) + ' rows (expected 393)';

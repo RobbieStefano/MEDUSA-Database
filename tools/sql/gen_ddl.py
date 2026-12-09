@@ -47,5 +47,5 @@ for i, name in enumerate(LOAD_ORDER, 1):
             out.write(f"INSERT INTO dbo.{name} ({', '.join(cols)}) VALUES\n")
             out.write(",\n".join("    (" + ", ".join(lit(r[c], types[c]) for c in cols) + ")" for r in rows[b:b + 200]))
             out.write(";\n")
-        out.write(f"PRINT '{name}: ' + CAST((SELECT COUNT(*) FROM dbo.{name}) AS VARCHAR(10)) + ' rows (expected {len(rows)})';\n")
+        out.write(f"DECLARE @n INT = (SELECT COUNT(*) FROM dbo.{name});\nPRINT '{name}: ' + CAST(@n AS VARCHAR(10)) + ' rows (expected {len(rows)})';\n")
 print("tables:", len(TABLES), "load scripts:", len(LOAD_ORDER))

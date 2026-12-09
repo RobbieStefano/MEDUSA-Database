@@ -21,4 +21,5 @@ INSERT INTO dbo.PROVIDER (EmployeeID, ProviderType, Specialty, NPI, AcceptingNew
     ('E1018', 'Nurse Practitioner', 'Internal Medicine', '1884791889', 'Y'),
     ('E1019', 'Physician Assistant', 'Family Medicine', '1552182488', 'N'),
     ('E1020', 'Physician Assistant', 'Family Medicine', '1307336882', 'Y');
-PRINT 'PROVIDER: ' + CAST((SELECT COUNT(*) FROM dbo.PROVIDER) AS VARCHAR(10)) + ' rows (expected 20)';
+DECLARE @n INT = (SELECT COUNT(*) FROM dbo.PROVIDER);
+PRINT 'PROVIDER: ' + CAST(@n AS VARCHAR(10)) + ' rows (expected 20)';

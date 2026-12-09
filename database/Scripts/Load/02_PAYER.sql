@@ -7,4 +7,5 @@ INSERT INTO dbo.PAYER (PayerID, PayerName, PayerType, ClaimsPhone) VALUES
     ('PY04', 'Summit BlueCare', 'Commercial', '(800) 555-0144'),
     ('PY05', 'Meridian Mutual Health', 'Commercial', '(800) 555-0155'),
     ('PY06', 'Northstar Health Alliance', 'Commercial / Medicare Advantage', '(800) 555-0166');
-PRINT 'PAYER: ' + CAST((SELECT COUNT(*) FROM dbo.PAYER) AS VARCHAR(10)) + ' rows (expected 6)';
+DECLARE @n INT = (SELECT COUNT(*) FROM dbo.PAYER);
+PRINT 'PAYER: ' + CAST(@n AS VARCHAR(10)) + ' rows (expected 6)';

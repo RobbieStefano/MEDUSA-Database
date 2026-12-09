@@ -375,4 +375,5 @@ INSERT INTO dbo.APPOINTMENT (AppointmentID, PatientID, ProviderEmployeeID, Locat
     ('A0371', 'P10169', 'E1012', 'L01', 'E1043', '2026-12-25', 'Phone', '2026-12-28 16:20:00', 20, 'Acute', 'Fever and cough', 'Scheduled', NULL),
     ('A0372', 'P10299', 'E1017', 'L01', 'E1043', '2026-12-29', 'Phone', '2026-12-30 10:20:00', 20, 'Acute', 'Cold symptoms / congestion', 'Scheduled', NULL),
     ('A0373', 'P10072', 'E1016', 'L02', 'E1045', '2026-12-27', 'Phone', '2026-12-30 18:00:00', 20, 'Acute', 'Sore throat', 'Scheduled', NULL);
-PRINT 'APPOINTMENT: ' + CAST((SELECT COUNT(*) FROM dbo.APPOINTMENT) AS VARCHAR(10)) + ' rows (expected 373)';
+DECLARE @n INT = (SELECT COUNT(*) FROM dbo.APPOINTMENT);
+PRINT 'APPOINTMENT: ' + CAST(@n AS VARCHAR(10)) + ' rows (expected 373)';

@@ -104,4 +104,5 @@ INSERT INTO dbo.PATIENT_INSURANCE (PolicyID, PatientID, PlanID, MemberID, GroupN
     ('POL101', 'P10290', 'PL06', '0470851740', 'G7234', 'Primary', 'Self', '2022-01-01', NULL),
     ('POL102', 'P10298', 'PL08', '0660596103', 'G7959', 'Primary', 'Self', '2025-01-01', NULL),
     ('POL103', 'P10299', 'PL02', '0220656161', NULL, 'Primary', 'Child of Subscriber', '2025-05-01', NULL);
-PRINT 'PATIENT_INSURANCE: ' + CAST((SELECT COUNT(*) FROM dbo.PATIENT_INSURANCE) AS VARCHAR(10)) + ' rows (expected 103)';
+DECLARE @n INT = (SELECT COUNT(*) FROM dbo.PATIENT_INSURANCE);
+PRINT 'PATIENT_INSURANCE: ' + CAST(@n AS VARCHAR(10)) + ' rows (expected 103)';
