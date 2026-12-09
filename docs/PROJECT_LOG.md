@@ -42,3 +42,11 @@ A running record of what was built and why. Newest entries at the bottom. Add an
 - Tooling decision: VS Code (mssql + SQL Database Projects extensions) with SQL Server Express LocalDB, instead of full Visual Studio, to keep the install light.
 - SDK-style SQL project in `database/`. Build order: reference tables -> EMPLOYEE and subtypes -> PATIENT, subtypes, insurance -> APPOINTMENT, ENCOUNTER -> coding tables -> CLAIM, PATIENT_STATEMENT -> PAYMENT.
 - Rules marked "Trigger" on the dataset's BUSINESS_RULES sheet become triggers; derived attributes become computed columns or views.
+
+## 9. SQL database built (2026-12-09)
+- SQL project `database/MEDUSA.sqlproj` (SDK-style; builds with `dotnet build`, opens in VS Code or Visual Studio).
+- 21 tables with PK, FK (including the composite FK for BR-63), UNIQUE and CHECK constraints; indexes on foreign keys; filtered unique indexes for BR-54 and BR-81.
+- Derived attributes as views (`vw_ENCOUNTER_SERVICE_CHARGE`, `vw_CLAIM_TOTAL`); reports `vw_CHRONIC_CARE_FOLLOWUP` (BR-72) and `vw_RULE_EXCEPTIONS` (time-based rules).
+- 10 triggers for cross-table rules (BR-03, 09, 12, 15, 17/20, 19, 21, 23, 42-48, 64-71, 74, 76, 84-85, 89, 92-93).
+- Deployed to SQL Server 2022 Express; all 4,734 rows loaded with constraints and triggers on; `DBCC CHECKCONSTRAINTS` clean; 12/12 integrity tests rejected as expected.
+- Tooling installed: VS Code mssql + SQL Database Projects extensions, SQL Server 2022 Express, .NET SDK 8, sqlcmd.
