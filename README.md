@@ -1,7 +1,9 @@
 # MEDUSA Clinic Database
 
-Business Database Management Systems group project (*Modern Database Management*, 12th ed., Hoffer, Ramesh & Topi).
-MEDUSA is an outpatient clinic database covering patients, appointment scheduling, clinical encounters, diagnoses and services, insurance, claims, patient statements and payments.
+Business Database Management Systems group project.
+MEDUSA is an outpatient clinic database covering patients, appointment scheduling, clinical encounters, diagnoses and services, insurance, claims, patient statements and payments. 
+
+**ALL DATA IS RANDOMLY SIMULATED AND CREATED FROM THE GROUND UP, FAKE NAMES AND FAKE IDENTITIES USED FOR THE PURPOSE OF A CLASS PROJECT ON DATABASE DESIGN, INFRASTRUCTURE AND SQL QUERYING**
 
 See [`docs/Process_Outline.md`](docs/Process_Outline.md) for the step-by-step process from proposal to tested database.
 
