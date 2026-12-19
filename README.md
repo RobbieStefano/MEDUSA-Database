@@ -11,7 +11,7 @@ See [`docs/Process_Outline.md`](docs/Process_Outline.md) for the step-by-step pr
 |---|---|
 | `docs/` | Business rules (BR-01 to BR-94), schema reference, process outline |
 | `docs/history/` | Earlier submissions (proposal, Check Point 1, BR-01 to BR-63) |
-| `diagrams/` | ER (logical) and EER (conceptual) diagrams |
+| `diagrams/` | EER (conceptual), ER (logical) and relational schema (3NF) diagrams |
 | `data/` | Mock dataset workbook (data dictionary, business-rules sheet, one sheet per table) |
 | `data/csv/` | One CSV per table, used to load the database |
 | `tools/dataset/` | Scripts that generate and validate the mock dataset |

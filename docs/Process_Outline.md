@@ -34,7 +34,7 @@
 |---|---|---|
 | `docs/` | Requirements and design documentation that is graded | Business rules, schema reference, this outline |
 | `docs/history/` | Earlier submissions, kept to show how the design evolved | Proposal, Check Point 1, BR-01 to BR-63 |
-| `diagrams/` | Exported images of the design | `ER_Diagram.png` (logical), `EER_Diagram.png` (conceptual) |
+| `diagrams/` | Exported images of the design | `EER_Diagram.png` (conceptual), `ER_Diagram.png` (logical, with keys and data types), `Logical_Design.png` (relational schema in 3NF) |
 | `data/` | The dataset in its readable form | `MEDUSA_Dataset.xlsx`: data dictionary, business-rules sheet, one sheet per table |
 | `data/csv/` | The dataset in a load-ready form, one file per table, column names matching the tables | 21 CSV files |
 | `tools/dataset/` | Scripts that create and check the dataset, so it can be regenerated | `gen_data.py` -> `reduce.py` -> `v3.py` -> `v4.py` -> `v5.py`, `check_v5.py`, `build_v5.py`, data dictionary (`dd_v3`-`dd_v5`) |
@@ -64,6 +64,8 @@
 | Unary relationship (Supervises) | Self-referencing foreign key EMPLOYEE.SupervisorEmployeeID |
 | Composite attribute | One column per component |
 | Derived attribute | Not stored; calculated in a view |
+
+**Relational schema diagram** (`diagrams/Logical_Design.png`, Lucidchart page "Logical Design"): all 21 relations in textbook notation, one row of attributes per relation, primary keys bold and underlined, foreign keys italic, with the referenced table listed under each relation. Every relation is in 3NF; the dependencies kept on purpose (ENCOUNTER patient and provider, CLAIM ClaimSequence, the PATIENT subtype flags, NEW_PATIENT FirstVisitDate, Zip -> City, State) are each documented with the constraint or trigger that keeps them consistent.
 
 `docs/Schema_Reference.md` lists every column, data type, key and rule.
 
