@@ -32,7 +32,7 @@
 
 | Folder | Why it exists | What goes in it |
 |---|---|---|
-| `docs/` | Requirements and design documentation that is graded | Business rules, schema reference, this outline |
+| `docs/` | Requirements and design documentation that is graded | Business rules, schema reference, this outline, `MEDUSA_Presentation.pptx` (project presentation) |
 | `docs/history/` | Earlier submissions, kept to show how the design evolved | Proposal, Check Point 1, BR-01 to BR-63 |
 | `diagrams/` | Exported images of the design | `EER_Diagram.png` (conceptual), `ER_Diagram.png` (logical, with keys and data types), `Logical_Design.png` (relational schema in 3NF) |
 | `data/` | The dataset in its readable form | `MEDUSA_Dataset.xlsx`: data dictionary, business-rules sheet, one sheet per table |
