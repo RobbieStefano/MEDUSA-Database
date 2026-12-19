@@ -9,9 +9,9 @@ See [`docs/Process_Outline.md`](docs/Process_Outline.md) for the step-by-step pr
 
 | Folder | Contents |
 |---|---|
-| `docs/` | Business rules (BR-01 to BR-94), schema reference, process outline, project presentation |
+| `docs/` | Business rules (BR-01 to BR-94), logical design (EER to relations, 1NF-3NF), schema reference, process outline, project presentation |
 | `docs/history/` | Earlier submissions (proposal, Check Point 1, BR-01 to BR-63) |
-| `diagrams/` | EER (conceptual), ER (logical) and relational schema (3NF) diagrams |
+| `diagrams/` | EER (conceptual), relational schema (logical design in 3NF) and ER (keys and data types) diagrams |
 | `data/` | Mock dataset workbook (data dictionary, business-rules sheet, one sheet per table) |
 | `data/csv/` | One CSV per table, used to load the database |
 | `tools/dataset/` | Scripts that generate and validate the mock dataset |
